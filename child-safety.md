@@ -30,13 +30,9 @@ Fade에서는 위와 같은 콘텐츠 및 행위를 엄격히 금지합니다.
 
 ## 3. Reporting and Enforcement / 신고 및 조치
 
-Users can report suspected violations or inappropriate content through the reporting mechanism available within the Fade app.
+Users can report suspected violations, child safety concerns, or inappropriate content through the support email available within the Fade app. Fade reviews reports concerning child safety and takes appropriate action, including removal of prohibited content and restriction or termination of accounts when necessary.
 
-Fade reviews reports concerning child safety and takes appropriate action, including removal of prohibited content and restriction or termination of accounts when necessary.
-
-사용자는 Fade 앱 내 신고 기능을 통해 아동 안전과 관련된 위반 사항이나 부적절한 콘텐츠를 신고할 수 있습니다.
-
-Fade는 신고 내용을 검토하며, 필요한 경우 금지된 콘텐츠를 삭제하고 해당 계정의 이용을 제한하거나 종료하는 등 적절한 조치를 취합니다.
+사용자는 Fade 앱 내에서 제공되는 지원 이메일을 통해 아동 안전과 관련된 위반 사항, 우려사항 또는 부적절한 콘텐츠를 신고할 수 있습니다. Fade는 신고 내용을 검토하며, 필요한 경우 금지된 콘텐츠를 삭제하고 해당 계정의 이용을 제한하거나 종료하는 등 적절한 조치를 취합니다.
 
 ## 4. Child Safety Point of Contact / 아동 안전 담당자
 
